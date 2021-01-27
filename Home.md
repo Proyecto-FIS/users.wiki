@@ -46,11 +46,11 @@ La imagen Docker del microservicio está disponible aquí: [https://github.com/P
 
 9. **Debe haber pruebas unitarias implementadas en Javascript para el código del backend utilizando Jest (el usado en los ejercicios) o Mocha y Chai o  similar. Como norma general debe haber tests para todas las funciones no triviales de la aplicación. Probando tanto escenarios positivos como negativos.**
 
-Para los test, hemos utilizado Jest como test runner, y Supertest para los test de integración y end-to-end. Los test están disponibles aquí: https://github.com/Proyecto-FIS/users/tree/main/test. Como se puede observar en estos test, se prueban tanto escenarios positivos como negativos, a fin de que los test aporten utilidad a largo plazo.
+Para los test, hemos utilizado Jest como test runner, y Supertest para los test de integración y end-to-end. Los test están disponibles aquí: https://github.com/Proyecto-FIS/users/tree/main/tests. Como se puede observar en estos test, se prueban tanto escenarios positivos como negativos, a fin de que los test aporten utilidad a largo plazo.
 
 10. **Debe haber pruebas de integración con la base de datos.**
 
-En este enlace (https://github.com/Proyecto-FIS/users/tree/main/test/integration) se pueden ver los test de integración con la base de datos.
+En este enlace (https://github.com/Proyecto-FIS/users/tree/main/tests/integration) se pueden ver los test de integración con la base de datos.
 
 11. **Debe tener un mecanismo de autenticación en la API**
 
@@ -70,7 +70,6 @@ Las llamadas a la API, Redux y el LocalStorage son mockeadas. Además, no solo c
 
 3. **Consumo de algún API externa (distinta de las de los grupos de práctica).**
 
-Con el objetivo de que los usuarios puedan añadir una imagen de perfil cuando se registran en el sistema, hemos utilizado un almacenamiento de datos en la nube, en concreto, Amazon Simple Storage Service (Amazon S3). Para ello hemos utlizado el SDK que nos proveen,  la utilización de estos servicios se pueden ver en [https://github.com/Proyecto-FIS/users/blob/main/controllers](https://github.com/Proyecto-FIS/users/blob/main/controllers/customer_controller.js), en los métodos PUT y POST tanto de customers como de toasters.
 
 4. **Uso de redux como forma de gestionar el estado de los componentes de React en el frontend.**
 
@@ -84,7 +83,7 @@ Un ejemplo de un componente correspondiente a este microservicio con un formular
 
 En el ejemplo anterior, se pueden observar los validadores usados en cada uno de los campos del formulario, así como el tratamiento de los errores y la prevención de enviar el formulario si hay errores de validación en el mismo.
 
-6. **Uso de mongoose para validar los objetos antes de almacenarlos en la base de datos.**
+6. **Uso de Mongoose para validar los objetos antes de almacenarlos en la base de datos.**
 
 Si miramos los ficheros de modelos del microservicio (https://github.com/Proyecto-FIS/users/tree/main/models) los campos de cada modelo presentan validación de datos en su definición.
 
@@ -95,6 +94,11 @@ Puede consultarse aquí: http://coffaine-users.herokuapp.com/api-docs
 8. **Implementación de un mecanismo de autenticación más completo.**
 
 Para la autenticación de los usuarios hacemos uso de un sistema de autenticación avanzado mediante tokens, para ello nos hemos ayudado de la librería JWT (JSON Web Tokens).
+
+9. **Utilizar algún otro tipo de almacenamiento de datos en cloud como Amazon S3**
+
+Con el objetivo de que los usuarios puedan añadir una imagen de perfil cuando se registran en el sistema, hemos utilizado un almacenamiento de datos en la nube, en concreto, Amazon Simple Storage Service (Amazon S3). Para ello hemos utlizado el SDK que nos proveen, la utilización de estos servicios se pueden ver en [https://github.com/Proyecto-FIS/users/blob/main/controllers](https://github.com/Proyecto-FIS/users/blob/main/controllers/customer_controller.js), en los métodos PUT y POST tanto de customers como de toasters.
+
 
 <ins>Requisitos de la aplicación basada en microservicios básica (solo hay 1 requisito)</ins>
 
