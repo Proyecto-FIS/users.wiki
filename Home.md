@@ -120,7 +120,7 @@ Hemos creado un frontend común para el proyecto, disponible en http://coffaine.
 
 3. **Realizar pruebas de integración automatizadas con los otros microservicios utilizando el sistema de integración continua.**
 
-En las pruebas end-to-end (https://github.com/Proyecto-FIS/users/tree/main/test/e2e) las rutas que hacen uso de otros microservicios necesitan que los microservicios pertinentes estén arrancados en producción y funcionen adecuadamente. En caso contrario, los test fallarán. Este tipo de test nos ha ayudado mucho para saber cuándo ha habido cambios en la API de algún microservicio que ha afectado a la funcionalidad del nuestro.
+En las pruebas end-to-end (https://github.com/Proyecto-FIS/users/tree/main/tests/e2e) las rutas que hacen uso de otros microservicios necesitan que los microservicios pertinentes estén arrancados en producción y funcionen adecuadamente. En caso contrario, los test fallarán. Este tipo de test nos ha ayudado mucho para saber cuándo ha habido cambios en la API de algún microservicio que ha afectado a la funcionalidad del nuestro.
 
 4. **Uso de Kubernetes para el despliegue completo de todos los microservicios.**
 
