@@ -69,7 +69,7 @@ Bajo la carpeta __tests__ de cada subcarpeta contenida en el código del fronten
 Las llamadas a la API, Redux y el LocalStorage son mockeadas. Además, no solo comprobamos el renderizado correcto de los componentes sino también su respuesta a eventos del usuario.
 
 3. **Consumo de algún API externa (distinta de las de los grupos de práctica).**
-
+Con el objetivo de que los usuarios puedan añadir una imagen de perfil y generar una imagen de gatitos o cafés cuando no aporten una imagen propia, hemos utilizado 3 apis externas placekitten y alex.coffee para generar las imágenes aleatorias y amazón S3 para almacenar dichas imágenes, la utilización de estos servicios puede verse en https://github.com/Proyecto-FIS/users/blob/main/controllers, en los métodos POST y PUT tanto de customers como de toasters.
 
 4. **Uso de redux como forma de gestionar el estado de los componentes de React en el frontend.**
 
