@@ -2,7 +2,7 @@
 
 ## El nivel de acabado al que se presentan
 
-Nivel hasta 10 puntos
+Nivel hasta 10 puntos.
 
 ## Justificación de cómo han ido consiguiendo cada uno de los requisitos del microservicio
 
@@ -10,11 +10,11 @@ Nivel hasta 10 puntos
 
 1. **El backend debe ser una API REST tal como se ha visto en clase implementando al menos los métodos GET, POST, PUT y DELETE y devolviendo un conjunto de códigos de estado adecuado.**
 
-Al entrar en http://coffaine-users.herokuapp.com/api-docs, se puede observar la definición del API REST con los métodos GET, POST, PUT y DELETE implementados en los recursos en los que tiene sentido implemntarlos. Se pueden observar también los códigos de estado que puede devolver cada método y los motivos por los que son devueltos.
+Al entrar en http://coffaine-users.herokuapp.com/api-docs, se puede observar la definición del API REST con los métodos GET, POST, PUT y DELETE implementados en los recursos acordados tras el análisis de requisitos. Se pueden observar también los códigos de estado que puede devolver cada método y los motivos por los que son devueltos.
 
 2. **Debe tener un frontend que permita hacer todas las operaciones de la API (este frontend puede ser individual o estar integrado con el resto de frontends).**
 
-Hemos creado un frontend común para el proyecto, disponible en http://coffaine.herokuapp.com/. El repositorio de dicho frontend está en https://github.com/Proyecto-FIS/frontend. En la carpeta src/components, existe una carpeta por microservicio con los componentes desarrollados por cada pareja para su microservicio, así como una carpeta Common con los componentes compartidos por el resto de la aplicación.
+Hemos creado un frontend común para el proyecto, disponible en http://coffaine.herokuapp.com/. El repositorio de dicho frontend está en https://github.com/Proyecto-FIS/frontend. En la carpeta src/components, existe una carpeta por cada microservicio con los componentes desarrollados por cada pareja para su microservicio, así como una carpeta Common con los componentes compartidos por el resto de la aplicación.
 
 3. **Debe estar desplegado en la nube y ser accesible en una URL.**
 
@@ -32,19 +32,19 @@ Se ha documentado el API del microservicio usando Swagger. Puede consultarse aqu
 
 6. **Debe tener persistencia utilizando MongoDB**
 
-El microservicio usa MongoDB para la persistencia de datos. Usamos el ORM Mongoose para acceder a la misma. Los detalles de conexión a la misma están en variables de entorno. Para producción, estamos usando MongoDB Atlas para montar un pequeño cluster para la persistencia de los datos y aumentar la disponibilidad de los mismos.
+El microservicio usa MongoDB para la persistencia de datos. Usamos el ORM Mongoose para acceder a la misma. Los detalles para su conexión están en variables de entorno. En producción estamos usando MongoDB Atlas para montar un pequeño cluster para la persistencia de los datos y aumentar la disponibilidad de los mismos.
 
 7. **Utilizar gestión del código fuente y mecanismos de integración continua: El código debe estar subido a un repositorio de Github siguiendo Github flow; el código debe compilarse y probarse automáticamente usando Travis.ci en cada commit**
 
-Para gestionar el código fuente, usamos git y GitHub para el almacenamiento del código en la nube. La URL del repositorio es la siguiente: https://github.com/Proyecto-FIS/users, y estamos usando GitHub Actions para montar el sistema de integración continua, donde ejecutamos los test previos a la aceptación de cualquier Pull Request, y además tenemos automatizado el despliegue en Heroku. Se puede observar esto en la siguiente carpeta: https://github.com/Proyecto-FIS/users/tree/main/.github/workflows
+Para gestionar el código fuente, usamos git y GitHub para el almacenamiento del código en la nube. La URL del repositorio es la siguiente: https://github.com/Proyecto-FIS/users, y estamos usando GitHub Actions para montar el sistema de integración continua, donde ejecutamos los test previos a la aceptación de cualquier Pull Request, y además tenemos automatizado el despliegue en Heroku. Esto se puede observar en la siguiente carpeta: https://github.com/Proyecto-FIS/users/tree/main/.github/workflows
 
-Como prácticas de gestión de ramas, usamos GitHub flow. Por lo que creamos una rama por cada feature nueva y antes de fusionar con main es necesario realizar un Pull Request con la revisión positiva del código por algún miembro del equipo.
+Como prácticas de gestión de ramas usamos GitHub flow, por lo que creamos una rama por cada nueva feature y antes de fusionar con main es necesario realizar un Pull Request con la revisión positiva del código por algún miembro del equipo.
 
 8. **Debe haber definida una imagen Docker del proyecto**
 
 La imagen Docker del microservicio está disponible aquí: [https://github.com/Proyecto-FIS/users/blob/main/Dockerfile](https://github.com/Proyecto-FIS/users/blob/main/Dockerfile)
 
-9. **Debe haber pruebas unitarias implementadas en Javascript para el código del backend utilizando Jest (el usado en los ejercicios) o Mocha  y  Chai  o  similar. Como norma general debe haber tests para todas las funciones no triviales de la aplicación. Probando tanto escenarios positivos como negativos.**
+9. **Debe haber pruebas unitarias implementadas en Javascript para el código del backend utilizando Jest (el usado en los ejercicios) o Mocha y Chai o  similar. Como norma general debe haber tests para todas las funciones no triviales de la aplicación. Probando tanto escenarios positivos como negativos.**
 
 Para los test, hemos utilizado Jest como test runner, y Supertest para los test de integración y end-to-end. Los test están disponibles aquí: https://github.com/Proyecto-FIS/users/tree/main/test. Como se puede observar en estos test, se prueban tanto escenarios positivos como negativos, a fin de que los test aporten utilidad a largo plazo.
 
@@ -54,7 +54,7 @@ En este enlace (https://github.com/Proyecto-FIS/users/tree/main/test/integration
 
 11. **Debe tener un mecanismo de autenticación en la API**
 
-La autenticación de los usuarios se ha realizado con un sistema de tokens, para ello hacemos uso de un sistema de autenticación avanzado con JWT (JSON Web Tokens) Además, para facilitar la autenticación al resto de microservicios, hemos dotado a nuestra API de un método público que permita validar los tokens.
+La autenticación de los usuarios se ha realizado con un sistema de tokens. Para ello hacemos uso de un sistema de autenticación avanzado con JWT (JSON Web Tokens). Además, para facilitar la autenticación al resto de microservicios, hemos dotado a nuestra API de un método público que permite validar los tokens.
 
 <ins>Requisitos del microservicio avanzado (para los 10 puntos son necesarias 8 características)</ins>
 
@@ -88,7 +88,7 @@ En el ejemplo anterior, se pueden observar los validadores usados en cada uno de
 
 Si miramos los ficheros de modelos del microservicio (https://github.com/Proyecto-FIS/users/tree/main/models) los campos de cada modelo presentan validación de datos en su definición.
 
-7. **Tener el API REST documentado con swagger.**
+7. **Tener el API REST documentado con Swagger.**
 
 Puede consultarse aquí: http://coffaine-users.herokuapp.com/api-docs
 
@@ -100,7 +100,7 @@ Para la autenticación de los usuarios hacemos uso de un sistema de autenticaci�
 
 1. **Interacción completa entre todos los microservicios de la aplicación integrando información.**
 
-Este microservicio es el que se utiliza para autenticar a los usuarios por lo que el resto de microservicios tienen que hacer uso de nuestra API para validar los tokens, además de esto, nos comunicamos con el microservicio de ventas para borrar el historial de compras de un cliente cuando este decida darse de baja del sistema.
+Este microservicio es el que se utiliza para autenticar a los usuarios, por lo que el resto de microservicios tienen que hacer uso de nuestra API para validar los tokens. Además de esto, nos comunicamos con el microservicio de ventas para borrar el historial de compras de un cliente cuando éste decida darse de baja del sistema, así como sus suscripciones de pago, en caso de tenerlas.
 
 <ins>Requisitos de la aplicación basada en microservicios avanzada (para los 10 puntos son necesarias 6 características)</ins>
 
@@ -144,6 +144,6 @@ Y un detalle de las actividades realizadas aquí: https://clockify.me/shared/600
 
 ### Jacinto José Ruiz Díaz
 
-Se puede observar el reporte aquí: 
+Se puede observar el reporte aquí: https://clockify.me/shared/6010d046d0277a42967cb77c
 
-Y un detalle de las actividades realizadas aquí: 
+Y un detalle de las actividades realizadas aquí: https://clockify.me/shared/6010d0e32b5fb641a81cfaa7
