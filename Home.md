@@ -70,7 +70,7 @@ Las llamadas a la API, Redux y el LocalStorage son mockeadas. Además, no solo c
 
 3. **Consumo de algún API externa (distinta de las de los grupos de práctica).**
 
-Con el objetivo de que los usuarios puedan añadir una imagen de perfil cuando se registran en el sistema, hemos utilizado un almacenamiento de datos en la nube, en concreto, Amazon Simple Storage Service (Amazon S3). Para ello hemos utlizado el SDK que nos proveen, la utilización de este servicio puede verse en [https://github.com/Proyecto-FIS/users/blob/main/controllers](https://github.com/Proyecto-FIS/users/blob/main/controllers/customer_controller.js), en los métodos PUT y POST tanto de customers como de toasters.
+Con el objetivo de que los usuarios puedan añadir una imagen de perfil cuando se registran en el sistema, hemos utilizado un almacenamiento de datos en la nube, en concreto, Amazon Simple Storage Service (Amazon S3). Para ello hemos utlizado el SDK que nos proveen,  la utilización de estos servicios se pueden ver en [https://github.com/Proyecto-FIS/users/blob/main/controllers](https://github.com/Proyecto-FIS/users/blob/main/controllers/customer_controller.js), en los métodos PUT y POST tanto de customers como de toasters.
 
 4. **Uso de redux como forma de gestionar el estado de los componentes de React en el frontend.**
 
@@ -108,7 +108,7 @@ Para este caso se especificarán las tareas realizadas por esta pareja para logr
 
 1. **Implementación del patrón "circuit breaker" en las comunicaciones con otros servicios.**
 
-Hemos usado HystrixJS para implementar el patrón Circuit Breaker, usado en la comunicación con el microservicio de ventas y con la API de AWS. Además, hemos implementado el Dashboard de Hystrix para monitorizar los flujos de paquetes entre nuestro microservicio y el resto de servicios: http://coffaine-users.herokuapp.com
+Hemos usado HystrixJS para implementar el patrón Circuit Breaker, usado tanto en la comunicación con los otros microservicios de coffaine con con las APIs externas de imagenes de gatitos y cafés y Amazon Web Services. Además, hemos implementado el Dashboard de Hystrix para monitorizar los flujos de paquetes entre nuestro microservicio y el resto de servicios: http://coffaine-users.herokuapp.com
 
 2. **Tener un front end común que integre los frontends de cada uno de los microservicios.**
 
